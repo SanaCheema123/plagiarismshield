@@ -1,4 +1,6 @@
 # PlagiarismShield — Document Similarity & Plagiarism Checker
+<img width="1369" height="624" alt="WhatsApp Image 2026-05-22 at 12 39 57 AM" src="https://github.com/user-attachments/assets/40200e65-4151-4a6d-b9ad-1e3b719fdc77" />
+
 
 A full-stack application that detects copied, paraphrased, or similar content across documents using NLP pipelines, TF-IDF + BERT embeddings, cosine similarity, and AI writing detection.
 
